@@ -1,0 +1,23 @@
+.container {
+	width:700px;
+	margin:0 auto;
+}
+
+@media (max-width:960px);{
+	/*screen<960 px,this css will be read*/
+	.container{
+		width:700px;
+	}
+}
+@media(max-width:720px){
+/*screen <720px,css will be read*/
+.container{
+	width:500px;
+	}
+}
+@media(max-width:540px){
+/*screen <720px,css will be read*/
+.container{
+	width:300px;
+	}
+}
